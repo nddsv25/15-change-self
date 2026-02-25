@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 Ngày Bứt Phá</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-circles">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <div class="app-container">
+        <div id="goalStep" class="screen">
+            <div class="icon-header">🎯</div>
+            <h2>Mục tiêu của bạn</h2>
+            <p>Điều gì bạn muốn đạt được nhất sau 15 ngày tới?</p>
+            <textarea id="inputGoal" placeholder="Ví dụ: Làm chủ kỹ năng thuyết trình, hoàn thành 50 bài tập toán..."></textarea>
+            <button class="btn-main" onclick="startChallenge()">Bắt đầu hành trình</button>
+        </div>
+
+        <div id="challengeStep" class="screen hidden">
+            <header>
+                <div class="header-info">
+                    <span id="rankBadge" class="badge">🌱 Tập sự</span>
+                    <span id="expPoint" class="exp">0 EXP</span>
+                </div>
+                <div class="progress-wrapper">
+                    <div id="progressBarFill"></div>
+                </div>
+            </header>
+            <div id="dayContent"></div>
+        </div>
+
+        <div id="finalStep" class="screen hidden">
+            <div class="finish-box">
+                <div class="icon-header">🏆</div>
+                <h2>Tuyệt vời!</h2>
+                <p>Hành trình 15 ngày đã khép lại.</p>
+                
+                <div class="goal-review-card">
+                    <p class="label">Mục tiêu ban đầu:</p>
+                    <div id="reviewGoal"></div>
+                </div>
+
+                <p class="question">Bạn đã hoàn thành mục tiêu này chưa?</p>
+                <div class="choice-group">
+                    <button class="btn-choice success" onclick="finishSuccess()">Đã xong ✅</button>
+                    <button class="btn-choice fail" onclick="finishFail()">Chưa xong ❌</button>
+                </div>
+
+                <div id="feelingArea" class="hidden">
+                    <p class="question">Cảm xúc của bạn lúc này thế nào?</p>
+                    <textarea id="userFeeling" placeholder="Chia sẻ suy nghĩ của bạn..."></textarea>
+                    <button class="btn-main" onclick="restart()">Làm lại từ đầu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
